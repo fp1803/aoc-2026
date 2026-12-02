@@ -33,10 +33,11 @@ public class Day02 implements DayInterface {
     }
 
     private long processPartTwo() {
-        String colors = "roygbvroygbvroygbvroygbvroygbvroygbvroygbvroygbv";
+        String colors = "roygbv";
         String inputInstructions = InputReader.read("inputs/sample/day02.txt").get(0);
         int[] remaining = new int[6];
 
+        // build a frequency map of the instructions, so we know how many of each color we need to process.
         for (char instruction : inputInstructions.toCharArray()) {
             remaining[colors.indexOf(instruction)]++;
         }
