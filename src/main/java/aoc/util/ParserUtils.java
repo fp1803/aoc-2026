@@ -24,4 +24,10 @@ public class ParserUtils {
                 .map(line -> line.chars().map(c -> c - '0').boxed().toList())
                 .toList();
     }
+
+    public static List<List<String>> gridOfStrings(List<String> lines) {
+        return lines.stream()
+                .map(line -> line.chars().mapToObj(c -> String.valueOf((char) c)).toList())
+                .toList();
+    }
 }
