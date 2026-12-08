@@ -1,12 +1,12 @@
 package aoc;
 
-import aoc.days.Day05;
+import aoc.days.Day07;
 
 public class Main {
     public static void main(String[] args) {
-        Day05 day = new Day05();
+        Day07 day = new Day07();
 
-        // day.process_first_challenge();
+        day.process_first_challenge();
         day.process_second_challenge();
     }
 }
